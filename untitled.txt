@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Rose Day Shweta ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #ff4d6d, #ffb3c6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  text-align: center;
+}
+.card {
+  background: rgba(255,255,255,0.15);
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  max-width: 330px;
+  animation: fadeIn 2s ease;
+}
+.photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  box-shadow: 0 0 20px rgba(255,255,255,0.6);
+  margin-bottom: 15px;
+}
+.rose {
+  font-size: 60px;
+  animation: float 3s infinite ease-in-out;
+}
+h1 { font-size: 2.2em; margin: 10px 0; }
+p { font-size: 1.05em; line-height: 1.5; }
+.name { margin-top: 12px; font-weight: bold; }
+.btn {
+  margin-top: 18px;
+  padding: 12px 26px;
+  background: white;
+  color: #ff4d6d;
+  border: none;
+  border-radius: 30px;
+  font-size: 1em;
+  cursor: pointer;
+}
+.btn:hover { background: #ff4d6d; color: white; }
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to { opacity: 1; transform: scale(1); }
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <img class="photo" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAx..." />
+  <div class="rose">🌹</div>
+  <h1>Happy Rose Day</h1>
+  <p>Dear <b>Shweta</b>,<br>
+  This rose is a symbol of my love and the happiness you bring into my life 💖</p>
+  <p>You are my today, my tomorrow, and my forever.</p>
+  <p class="name">— Dinesh</p>
+  <button class="btn" onclick="alert('Will you be mine forever? ❤️')">
+    A Message for You
+  </button>
+</div>
+
+</body>
+</html>
